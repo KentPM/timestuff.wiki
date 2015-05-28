@@ -4,16 +4,16 @@ Timestuff is a personal project of mine for the use of the workers under the IBT
 ***
 ##Goals - Features#
 ###Completed#
--Calculate hourly wages
--include lead and fto differentials
--responsive design for mobile users
+* calculate hourly wages
+* include lead and fto differentials
+* responsive design for mobile users
 
 ###TODO#
--transition away from bootstrap css while remaining responsive to mobile
--transition away from Jquery for DOM manipulation - currently a bit of spaghetti code
--optimize code for DRY
--add look up yearly salary
--add insert looked up yearly into calculator automatically
--maintain SPA 
+* transition away from bootstrap css while remaining responsive to mobile
+* transition away from Jquery for DOM manipulation - currently a bit of spaghetti code
+* optimize code for DRY
+* add look up yearly salary
+* add insert looked up yearly into calculator automatically
+* maintain SPA 
 
 
